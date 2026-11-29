@@ -37,3 +37,16 @@ Disputes arising from services performed should first be raised directly with ou
 ## Accessibility Statement
 
 We aim to design this website to meet WCAG 2.1 Level AA guidelines and to work with common screen-reader software. If you encounter a page or feature that is difficult to access, please contact us at Info@dry1out.com or (888) 379-1688 with the page and issue you ran into. We will review reported issues and work to address them within a reasonable timeframe.
+
+## SMS / Text Messaging Terms
+
+Dry 1 Out Restoration and Construction runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Dry 1 Out Restoration and Construction customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (888) 379-1688 or email Info@dry1out.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
