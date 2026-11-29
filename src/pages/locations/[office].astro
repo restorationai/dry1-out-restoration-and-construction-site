@@ -214,4 +214,29 @@ const officeSchema = {
       </div>
     </div>
   </section>
+  {/* rankai:office-dni (Santino 11-28): the main site's model on an office page. The page
+     source and schema carry the office's own number; visitors see and dial our office
+     tracking line. No tracking_phone (client opted out, or only our line) = no swap. */}
+  {o.tracking_phone && o.tracking_phone_display && (
+    <script is:inline define:vars={{ fr: o.phone, ff: o.phone_display, tr: o.tracking_phone, tf: o.tracking_phone_display }}>
+      (function () { function run() {
+        document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
+          if ((a.getAttribute("href") || "").indexOf(fr) !== -1) a.setAttribute("href", "tel:" + tr);
+        });
+        document.querySelectorAll("[data-phone]").forEach(function (el) {
+          var v = el.getAttribute("data-phone") || "";
+          if (v.indexOf(ff) !== -1) el.setAttribute("data-phone", v.split(ff).join(tf));
+        });
+        var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), hits = [];
+        while (w.nextNode()) {
+          var n = w.currentNode, t = n.parentElement && n.parentElement.tagName;
+          if (t === "SCRIPT" || t === "STYLE") continue;
+          if (n.nodeValue && n.nodeValue.indexOf(ff) !== -1) hits.push(n);
+        }
+        hits.forEach(function (n) { n.nodeValue = n.nodeValue.split(ff).join(tf); });
+      }  // after the whole page (the footer comes after this script)
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+      })();
+    </script>
+  )}
 </BaseLayout>

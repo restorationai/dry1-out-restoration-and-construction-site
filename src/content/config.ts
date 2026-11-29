@@ -137,6 +137,9 @@ const offices = defineCollection({
     zip: z.string().nullable().optional(),
     phone: z.string(),
     phone_display: z.string(),
+    // the office DNI line (office_pages.py, 11-28)
+    tracking_phone: z.string().nullable().optional(),
+    tracking_phone_display: z.string().nullable().optional(),
     lat: z.number().nullable().optional(),
     lng: z.number().nullable().optional(),
     gbp_url: z.string().nullable().optional(),
