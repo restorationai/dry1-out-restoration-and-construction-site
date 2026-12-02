@@ -5,14 +5,18 @@
 export const brand = {
   slug: "dry1-out-restoration-and-construction",
   displayName: "Dry 1 Out Restoration and Construction",
-  shortName: "Dry 1 Out",
+  shortName: "Dry 1 Out Restoration and Construction",
   legalName: "Dry 1 Out Restoration and Construction",
   // Registered DBA / trade name — filled by rename_site_sync.py the moment
   // the state approves the client's DBA filing (empty until then). When set,
   // the footer carries the "[legal] doing business as [DBA]" line and schema
   // declares it as the business name, so Google/BrightLocal find the new
   // name corroborated on the site before and during the GBP rename.
-  dbaName: "",
+  dbaName: "Dry 1 Out Restoration and Construction - 24/7 Emergency Water & Fire Damage Restoration",
+  // Brand name as text beside the header logo (Santino 2026-11-21): set
+  // ONLY by the rename flow (header_name_rollout.py) from the Citations
+  // Building stage on. false = logo only.
+  headerName: true,
   domain: "dry1out.com",
   canonicalUrl: "https://dry1out.com",
   phone: "(888) 379-1688",
