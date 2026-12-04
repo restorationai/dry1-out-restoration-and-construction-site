@@ -20,7 +20,8 @@ const footerServices = _svcPinned.length ? _svcPinned : _svcAll.slice(0, 8);
 // Address lines only; the footer keeps the one brand phone below.
 const offices = (await getCollection("offices")).sort((a, b) => a.data.city.localeCompare(b.data.city));
 // footer_first (area-regions.json): the cities the client named lead the
-// 10-area list (Jason/Dry 1 Out 2026-11-21: San Jose, Hayward, Vista).
+// 10-area list (Jason/Dry 1 Out 2026-11-21: Hayward, Vista; San Jose dropped
+// from the lead 12-04, Cole: "we don't have a San Jose location anymore").
 const _footerFirst: string[] = ((areaRegions as any).footer_first || []) as string[];
 const _ffRank = (slug: string) => { const i = _footerFirst.indexOf(slug); return i < 0 ? 999 : i; };
 const areas = (await getCollection("serviceAreas")).sort((a, b) =>
