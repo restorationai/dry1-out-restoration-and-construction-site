@@ -41,7 +41,7 @@ Walnut Creek sits in a valley bowl between the Diablo foothills and the Berkeley
 
 ## Coverage and how fast we can get there
 
-Walnut Creek is served out of Dry 1 Out's [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, Hayward, CA 94545. The run east is a direct shot along I-580 through the Tri-Valley, connecting to State Route 24 into the Walnut Creek basin, or I-238 to I-880 as an alternate depending on traffic through the Caldecott corridor. Crews are dispatched around the clock, 24/7, so a call placed overnight or on a weekend still gets a response moving.
+Walnut Creek is served out of Dry 1 Out's [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, Hayward, CA 94545. The run is I-580 east to I-680 north through San Ramon into Walnut Creek, or north via I-880 and SR-24 through the Caldecott Tunnel as an alternate depending on traffic. Crews are dispatched around the clock, 24/7, so a call placed overnight or on a weekend still gets a response moving.
 
 ## Building stock, site conditions, and permits in Walnut Creek
 

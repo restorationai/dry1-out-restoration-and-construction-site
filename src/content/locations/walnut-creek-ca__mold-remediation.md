@@ -36,7 +36,7 @@ Walnut Creek is covered from our [Hayward office](/locations/hayward-ca/) at 253
 
 ## Walnut Creek Insurance Coordination
 
-Mold claims in Walnut Creek frequently trace back to a covered event, a slow roof leak, a failed supply line, or a sump pump that couldn't keep up during a wet winter, and whether the resulting mold damage is covered often depends on how quickly the source was addressed. We document moisture readings, photograph affected materials, and provide the kind of itemized scope most carriers want to see, which helps homeowners avoid disputes over whether the mold growth was a sudden event or a long-term maintenance issue.
+Mold claims often trace back to a sudden event such as a burst pipe or a failed supply line. Gradual leaks are usually not covered, and sump pump failure is covered only if the policy has a water backup endorsement, so check your policy. We document moisture readings, photograph affected materials, and provide the kind of itemized scope most carriers want to see, which helps homeowners avoid disputes over whether the mold growth was a sudden event or a long-term maintenance issue.
 
 ## Local note
 

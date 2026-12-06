@@ -35,7 +35,7 @@ The first visit is about finding out how far the water actually traveled, not ju
 
 ## Reaching Walnut Creek from Hayward
 
-Walnut Creek is served from our [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, typically routed via I-880 to I-238 and east on I-580 before connecting to CA-24 into the city. That corridor can back up during commute windows, so when a loss is reported we factor current traffic into scheduling rather than quoting a fixed window that doesn't hold up on a Tuesday afternoon. Because we answer 24/7, a call placed overnight gets a crew moving toward Walnut Creek before the morning commute even starts.
+Walnut Creek is served from our [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, typically routed via I-238 and I-580 east to I-680 north into the city, or via I-880 and CA-24 through the Caldecott Tunnel. That corridor can back up during commute windows, so when a loss is reported we factor current traffic into scheduling rather than quoting a fixed window that doesn't hold up on a Tuesday afternoon. Because we answer 24/7, a call placed overnight gets a crew moving toward Walnut Creek before the morning commute even starts.
 
 ## Walnut Creek Insurance Coordination
 

@@ -32,7 +32,7 @@ We start with what's visible, staining, discoloration, bubbling paint, a musty s
 
 ## Reaching Walnut Creek from Our Hayward Office
 
-Walnut Creek is covered out of our [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, the most direct run is north on I-880 to I-580, then east on SR-24 through the Caldecott Tunnel into the Walnut Creek basin. It's a straightforward freeway route regardless of which part of the city you're in, whether that's a condo near downtown or a hillside home off one of the canyon roads. Because the office is new to the area, we're not going to claim a long track record of jobs here, what we can tell you is that the route is short enough that scheduling a free inspection doesn't mean a long wait, and our hours are 24/7 if you want to reach out outside a normal workday.
+Walnut Creek is covered out of our [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, the most direct run is north on I-880 to I-580, then east on SR-24 through the Caldecott Tunnel into the Walnut Creek basin. It's a straightforward freeway route regardless of which part of the city you're in, whether that's a condo near downtown or a hillside home off one of the canyon roads. The route is short enough that scheduling a free inspection doesn't mean a long wait, and our hours are 24/7 if you want to reach out outside a normal workday.
 
 ## Local note
 
