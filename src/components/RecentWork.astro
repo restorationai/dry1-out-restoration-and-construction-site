@@ -3,6 +3,7 @@
 // (branding/{cid}/job-photos), pulled in at build time. Renders nothing if there
 // are no photos yet, so it never shows an empty section.
 import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
 import { srcsetFor } from "~/lib/images";
 // Coverage name for general pages: both offices (Cole 2026-11-18: "make sure the info says Vista and Hayward for all combined pages"). brand.marketArea, else the home city.
 const areaName = String((brand as { marketArea?: string }).marketArea || brand.primaryCity);
@@ -28,7 +29,7 @@ const photos = (brand.jobPhotos || []).slice(0, 12);
                 sizes={img.srcset ? "(min-width:1024px) 25vw, (min-width:640px) 33vw, 50vw" : undefined}
                 width={img.width}
                 height={img.height}
-                alt={`${brand.displayName}, recent ${areaName} job`}
+                alt={`${googleNameOr(brand.displayName)}, recent ${areaName} job`}
                 class="w-full h-full object-cover"
                 loading="lazy"
                 decoding="async"
