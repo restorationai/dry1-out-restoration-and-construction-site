@@ -51,7 +51,7 @@ Homeowners insurance typically covers mold remediation when the growth is a dire
 
 ## Seasonal & regional considerations
 
-Vista sits far enough inland from the coast that it doesn't get San Diego's heaviest marine layer humidity, but homes here still see moisture problems tied to irrigation overspray against stucco walls, aging plumbing in older neighborhoods, and crawl space homes where ventilation was never adequate to begin with. Growth tends to follow a specific leak or intrusion rather than ambient humidity alone, which is part of why finding the actual water source matters more here than in more consistently humid climates.
+Vista's marine layer can keep morning humidity elevated, and homes here also see moisture problems tied to irrigation overspray against stucco walls, aging plumbing in older neighborhoods, and crawl space homes where ventilation was never adequate to begin with. Growth tends to follow a specific leak or intrusion rather than ambient humidity alone, which is part of why finding the actual water source matters more here than in more consistently humid climates.
 
 ## Service area
 
