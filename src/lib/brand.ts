@@ -83,7 +83,7 @@ export const brand = {
   imagesBase: "https://images.dry1out.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-XPZ0LZJ76F",
   clarityProjectId: "zlbihf4lsf",
   // Client-owned tags (Cole 2026-10-26: "can we add our Google and meta tags to the website?")
   clientGoogleTagId: "AW-17829072059",
