@@ -219,6 +219,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-30"
  },
+ "/service-areas/ashland-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/service-areas/berkeley-ca/": {
   "modified": "2026-12-06",
   "published": "2026-09-29"
@@ -274,6 +278,14 @@
  "/service-areas/bonsall-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-03"
+ },
+ "/service-areas/bostonia-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/bostonia-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/service-areas/camp-pendleton-mainside-ca/": {
   "modified": "2026-12-06",
@@ -579,6 +591,14 @@
   "modified": "2026-12-06",
   "published": "2026-09-29"
  },
+ "/service-areas/eucalyptus-hills-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/eucalyptus-hills-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/service-areas/fairbanks-ranch-ca/": {
   "modified": "2026-12-06",
   "published": "2026-10-03"
@@ -590,6 +610,14 @@
  "/service-areas/fairbanks-ranch-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-03"
+ },
+ "/service-areas/fallbrook-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/fallbrook-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/service-areas/foster-city-ca/": {
   "modified": "2026-12-06",
@@ -751,6 +779,14 @@
   "modified": "2026-12-06",
   "published": "2026-10-02"
  },
+ "/service-areas/la-mesa-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/la-mesa-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/service-areas/lake-san-marcos-ca/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
@@ -762,6 +798,14 @@
  "/service-areas/lake-san-marcos-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
+ },
+ "/service-areas/lakeside-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/lakeside-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/service-areas/mountain-view-ca/": {
   "modified": "2026-12-06",
@@ -879,6 +923,14 @@
   "modified": "2026-12-06",
   "published": "2026-09-29"
  },
+ "/service-areas/pala-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/pala-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/service-areas/pleasanton-ca/": {
   "modified": "2026-12-06",
   "published": "2026-11-04"
@@ -914,6 +966,14 @@
  "/service-areas/poway-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-05"
+ },
+ "/service-areas/ramona-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/ramona-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/service-areas/rancho-santa-fe-ca/": {
   "modified": "2026-12-06",
@@ -1018,6 +1078,14 @@
  "/service-areas/san-diego-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-29"
+ },
+ "/service-areas/san-diego-country-estates-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/san-diego-country-estates-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/service-areas/san-francisco-ca/": {
   "modified": "2026-12-06",
@@ -1279,6 +1347,14 @@
   "modified": "2026-12-06",
   "published": "2026-09-29"
  },
+ "/service-areas/santee-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/santee-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/service-areas/solana-beach-ca/": {
   "modified": "2026-12-06",
   "published": "2026-10-04"
@@ -1442,6 +1518,14 @@
  "/service-areas/walnut-creek-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-12-05"
+ },
+ "/service-areas/winter-gardens-ca/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/service-areas/winter-gardens-ca/water-damage-restoration/": {
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/services/": {
   "modified": "2026-12-06",
