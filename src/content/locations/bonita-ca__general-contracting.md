@@ -32,7 +32,7 @@ We start with an on-site walkthrough to scope the work, whether that's a kitchen
 
 ## Reaching Bonita from Vista
 
-Our crews travel into Bonita regularly as part of the San Diego County service area we cover from our Vista headquarters, typically routing down through the I-15 and SR-54 corridor to reach the hillside and valley-floor properties that make up most of the city. For renovation and remodel work, which is scheduled rather than dispatched as an emergency, we coordinate site visits around permit timing, material lead times, and the homeowner's own schedule rather than racing a clock.
+Our crews travel into Bonita regularly as part of the San Diego County service area we cover from our Vista headquarters, typically routing down through the I-15 and SR-54 corridor to reach the hillside and valley-floor properties that make up most of the community. For renovation and remodel work, which is scheduled rather than dispatched as an emergency, we coordinate site visits around permit timing, material lead times, and the homeowner's own schedule rather than racing a clock.
 
 ## Bonita Insurance Coordination for Rebuild Work
 
