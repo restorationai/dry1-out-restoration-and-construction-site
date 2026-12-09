@@ -37,7 +37,7 @@ Mold remediation addresses mold that is already visible or has been identified b
 
 ## Coverage and how fast we can get there
 
-Ashland is served out of our [Hayward office](/locations/hayward-ca/) at 2536 Barrington Ct, a short run down Hesperian Boulevard or via I-880 into the Ashland area. That proximity means a crew isn't crossing the Bay or fighting cross-county traffic to reach a job, just local surface streets and a few minutes of freeway. We answer 24/7, and a dispatcher can walk you through what to shut off or move before a crew arrives.
+Ashland is served out of our [Hayward office](/locations/hayward-ca/), a short run down Hesperian Boulevard or via I-880 into the Ashland area. That proximity means a crew isn't crossing the Bay or fighting cross-county traffic to reach a job, just local surface streets and a few minutes of freeway. We answer 24/7, and a dispatcher can walk you through what to shut off or move before a crew arrives.
 
 ## Building stock, site conditions, and permits in Ashland
 
