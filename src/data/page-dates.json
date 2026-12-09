@@ -219,6 +219,26 @@
   "modified": "2026-12-06",
   "published": "2026-10-30"
  },
+ "/service-areas/alpine-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/alpine-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/alpine-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/alpine-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/alpine-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/ashland-ca/": {
   "modified": "2026-12-09",
   "published": "2026-12-08"
@@ -258,6 +278,18 @@
  "/service-areas/berkeley-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-29"
+ },
+ "/service-areas/bonita-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/bonita-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/bonita-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/bonsall-ca/": {
   "modified": "2026-12-06",
@@ -530,6 +562,26 @@
  "/service-areas/del-mar-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-04"
+ },
+ "/service-areas/descanso-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/descanso-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/descanso-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/descanso-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/descanso-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/dublin-ca/": {
   "modified": "2026-12-06",
@@ -887,6 +939,74 @@
   "modified": "2026-12-06",
   "published": "2026-10-02"
  },
+ "/service-areas/imperial-beach-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/imperial-beach-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/imperial-beach-ca/mold-inspection/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/imperial-beach-ca/mold-remediation/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/imperial-beach-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/imperial-beach-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/jamul-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/jamul-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/jamul-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/jamul-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/jamul-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/julian-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/la-mesa-ca/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
@@ -959,6 +1079,30 @@
   "modified": "2026-12-09",
   "published": "2026-12-09"
  },
+ "/service-areas/mount-laguna-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/mount-laguna-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/mount-laguna-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/mount-laguna-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/mount-laguna-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/mount-laguna-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/mountain-view-ca/": {
   "modified": "2026-12-06",
   "published": "2026-11-10"
@@ -978,6 +1122,30 @@
  "/service-areas/mountain-view-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-11-18"
+ },
+ "/service-areas/national-city-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/national-city-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/national-city-ca/mold-inspection/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/national-city-ca/vandalism-damage-cleanup-and-repair/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/national-city-ca/vehicle-impact-damage-repair/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/national-city-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/newark-ca/": {
   "modified": "2026-12-06",
@@ -1095,6 +1263,26 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/pine-valley-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pine-valley-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pine-valley-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pine-valley-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pine-valley-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/pleasanton-ca/": {
   "modified": "2026-12-06",
   "published": "2026-11-04"
@@ -1110,6 +1298,26 @@
  "/service-areas/pleasanton-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-11-05"
+ },
+ "/service-areas/potrero-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/potrero-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/potrero-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/potrero-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/potrero-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/poway-ca/": {
   "modified": "2026-12-06",
@@ -1564,7 +1772,7 @@
   "published": "2026-09-29"
  },
  "/service-areas/santee-ca/": {
-  "modified": "2026-12-08",
+  "modified": "2026-12-09",
   "published": "2026-12-08"
  },
  "/service-areas/santee-ca/general-contracting/": {
