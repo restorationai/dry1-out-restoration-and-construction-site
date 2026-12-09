@@ -283,6 +283,10 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/bostonia-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/bostonia-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
@@ -351,6 +355,18 @@
   "modified": "2026-12-06",
   "published": "2026-09-29"
  },
+ "/service-areas/casa-de-oro-mount-helix-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/casa-de-oro-mount-helix-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/casa-de-oro-mount-helix-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/castro-valley-ca/": {
   "modified": "2026-12-06",
   "published": "2026-11-01"
@@ -418,6 +434,46 @@
  "/service-areas/concord-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-29"
+ },
+ "/service-areas/coronado-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/coronado-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/coronado-ca/mold-remediation/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/coronado-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/coronado-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/crest-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/crest-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/crest-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/crest-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/crest-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/daly-city-ca/": {
   "modified": "2026-12-06",
@@ -595,6 +651,10 @@
   "modified": "2026-12-09",
   "published": "2026-12-08"
  },
+ "/service-areas/eucalyptus-hills-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/eucalyptus-hills-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
@@ -614,6 +674,22 @@
  "/service-areas/fallbrook-ca/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/service-areas/fallbrook-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/fallbrook-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/fallbrook-ca/mold-remediation/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/fallbrook-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/fallbrook-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
@@ -662,6 +738,38 @@
  "/service-areas/fremont-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-29"
+ },
+ "/service-areas/granite-hills-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/granite-hills-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/granite-hills-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/harbison-canyon-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/harbison-canyon-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/harbison-canyon-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/harbison-canyon-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/harbison-canyon-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/harmony-grove-ca/": {
   "modified": "2026-12-06",
@@ -783,9 +891,33 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/la-mesa-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/la-mesa-ca/mold-inspection/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/la-mesa-ca/mold-remediation/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/la-mesa-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/service-areas/la-presa-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/la-presa-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/la-presa-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/lake-san-marcos-ca/": {
   "modified": "2026-12-06",
@@ -803,9 +935,29 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/lakeside-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/lakeside-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/lakeside-ca/water-damage-restoration/": {
   "modified": "2026-12-09",
   "published": "2026-12-08"
+ },
+ "/service-areas/lemon-grove-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/lemon-grove-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/lemon-grove-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/mountain-view-ca/": {
   "modified": "2026-12-06",
@@ -927,6 +1079,18 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/pala-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pala-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/pala-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/pala-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
@@ -971,9 +1135,49 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/ramona-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/ramona-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/ramona-ca/mold-remediation/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/ramona-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/ramona-ca/water-damage-restoration/": {
   "modified": "2026-12-09",
   "published": "2026-12-08"
+ },
+ "/service-areas/rancho-mission-viejo-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/rancho-mission-viejo-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/rancho-mission-viejo-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/rancho-san-diego-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/rancho-san-diego-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/rancho-san-diego-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/rancho-santa-fe-ca/": {
   "modified": "2026-12-06",
@@ -1082,6 +1286,18 @@
  "/service-areas/san-diego-country-estates-ca/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/service-areas/san-diego-country-estates-ca/fire-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/san-diego-country-estates-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/san-diego-country-estates-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/san-diego-country-estates-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
@@ -1351,6 +1567,14 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/service-areas/santee-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/santee-ca/storm-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/service-areas/santee-ca/water-damage-restoration/": {
   "modified": "2026-12-09",
   "published": "2026-12-08"
@@ -1394,6 +1618,18 @@
  "/service-areas/south-san-francisco-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-11-04"
+ },
+ "/service-areas/spring-valley-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/spring-valley-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/service-areas/spring-valley-ca/water-damage-restoration/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/sunnyvale-ca/": {
   "modified": "2026-12-06",
@@ -1522,6 +1758,10 @@
  "/service-areas/winter-gardens-ca/": {
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/service-areas/winter-gardens-ca/general-contracting/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/service-areas/winter-gardens-ca/water-damage-restoration/": {
   "modified": "2026-12-08",
