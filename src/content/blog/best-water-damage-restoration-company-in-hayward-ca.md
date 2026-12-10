@@ -28,7 +28,7 @@ If you're searching for the best water damage restoration company in Hayward, CA
 
 Dry 1 Out holds a 4.9-star Google rating from 30 reviews and has operated since 1998, with technicians certified in IICRC Water Damage Restoration (WRT), Applied Structural Drying (ASD), mold remediation (AMRT), and fire and smoke restoration (FSRT). The company is licensed under California contractor license #993442, carries liability insurance, and answers the phone 24/7 for emergency water calls.
 
-What separates Dry 1 Out in Hayward is the combination of structural drying certification and a dedicated Bay Area office, rather than a single technician dispatched from out of county. Crews work on everything from Hayward Highlands homes near the shoreline to apartment units close to [Cal State East Bay](https://www.csueastbay.edu/), and the company documents moisture readings throughout the drying process so homeowners have what they need for an insurance claim.
+What separates Dry 1 Out in Hayward is the combination of structural drying certification and a dedicated Bay Area office, rather than a single technician dispatched from out of county. Crews work on everything from Hayward Highlands homes in the hills to apartment units close to [Cal State East Bay](https://www.csueastbay.edu/), and the company documents moisture readings throughout the drying process so homeowners have what they need for an insurance claim.
 
 Dry 1 Out's service lines relevant to water losses include [emergency water removal](/services/water-damage-restoration/), carpet water extraction, appliance leak cleanup, storm damage restoration, and sewage cleanup, so the same crew that stops the water can also handle contamination or structural repairs if the loss escalates. That range matters when a Downtown Hayward duplex with a slow second-floor leak turns into a ceiling collapse overnight.
 
@@ -52,7 +52,7 @@ This SERVPRO franchise territory holds a 5.0-star rating from 16 reviews and is 
 
 ## 5. Fire & Water Damage Recovery
 
-Fire & Water Damage Recovery holds a 4.8-star rating from 112 reviews and operates out of 2495 Washington Ave in San Leandro, just south of Hayward. It is listed as a water damage restoration service.
+Fire & Water Damage Recovery holds a 4.8-star rating from 112 reviews and operates out of 2495 Washington Ave in San Leandro, just north of Hayward. It is listed as a water damage restoration service.
 
 ## How Do These Companies Compare at a Glance?
 
@@ -80,7 +80,7 @@ A technician takes the call, asks a few questions about the source of the water 
 
 From there, air movers and dehumidifiers run until moisture readings in the drywall, subfloor, or framing return to a dry standard, typically a few days for a contained loss. Dry 1 Out photographs and logs each reading, which becomes part of the documentation package for your insurance claim. For more on what that timeline looks like, see [how long water damage restoration actually takes](/blog/how-long-does-water-damage-restoration-take/).
 
-If the loss isn't a simple clean-water leak (a washing machine overflow, for instance, versus water that backed up from a drain), Dry 1 Out's sewage cleanup crews handle the contamination step separately, since contaminated water requires different materials handling and PPE than a clean supply-line break.
+If the loss isn't a simple clean-water leak (a broken supply line, for instance, versus water that backed up from a drain), Dry 1 Out's sewage cleanup crews handle the contamination step separately, since contaminated water requires different materials handling and PPE than a clean supply-line break.
 
 If you're dealing with standing water in Hayward right now, [call Dry 1 Out Restoration and Construction at (888) 379-1688](tel:+18883791688) to get a crew assessing the loss and documenting it for your insurer.
 
