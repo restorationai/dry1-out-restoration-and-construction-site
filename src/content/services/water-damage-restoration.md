@@ -19,7 +19,7 @@ rendered: true
 ---
 **Water coming up through baseboards, a ceiling stain spreading overnight, or a washing machine supply line that let go while you were at work?** Water damage restoration is the work of getting standing water out and the structure dry before it becomes a second, much more expensive problem. We answer 24/7, and the clock that matters most starts the moment water touches drywall, subfloor, or insulation.
 
-**Key facts for Vista, CA:** Dry 1 Out Restoration and Construction is based at 1235 Activity Dr in Vista, CA and answers water damage calls 24/7 at (888) 379-1688. The company holds California contractor license #993442, is an IICRC Certified Firm, and was rated 4.9 stars across 30 Google reviews as of December 2026. From Vista, the crew covers water damage restoration across North County San Diego, including Oceanside, Carlsbad, San Marcos, Escondido and Encinitas.
+**Key facts for Vista, CA:** Dry 1 Out Restoration and Construction is based at 1235 Activity Dr in Vista, CA and answers water damage calls 24/7 at (888) 379-1688. The company holds California contractor license #993442, is an IICRC Certified Firm, and was rated 4.9 stars across 30 Google reviews as of October 2026. From Vista, the crew covers water damage restoration across North County San Diego, including Oceanside, Carlsbad, San Marcos, Escondido and Encinitas.
 
 ## What Water Damage Restoration actually involves
 
