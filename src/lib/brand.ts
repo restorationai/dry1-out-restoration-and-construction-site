@@ -57,7 +57,7 @@ export const brand = {
   foundedYear: "1998",
   primaryCity: "Vista",
   mainOfficeRegion: "San Diego County",
-  homeRegion: "Hayward & Vista, CA",
+  homeRegion: "Vista & Hayward, CA",
   // Coverage name on the general (non-city) pages and the homepage FAQ
   // (Cole 2026-11-18: "make sure the info says Vista and Hayward for all
   // combined pages"). City pages keep their own city.
@@ -66,7 +66,7 @@ export const brand = {
   // SERVICE REGION (Santino 2026-11-19): multi-metro clients name the region
   // on every region-wide surface (see src/lib/region.ts); city pages and the
   // address/NAP keep the city. Empty = one-metro client, city wording.
-  serviceRegion: "Hayward & Vista, CA",
+  serviceRegion: "Vista & Hayward, CA",
   serviceRegionDetail: "",
   // primaryCity/primaryState = the #1 MARKETING city (headlines, coverage
   // copy). addressCity/addressState = where the business PHYSICALLY is.
