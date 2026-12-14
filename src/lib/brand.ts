@@ -88,7 +88,7 @@ export const brand = {
   // Client-owned tags (Cole 2026-10-26: "can we add our Google and meta tags to the website?")
   clientGoogleTagId: "AW-17829072059",
   metaPixelId: "818323828294572",
-  logoUrl: "/images/logo.png",
+  logoUrl: "/images/logo.png?v=20261214",
   licenseNumbers: ["#993442"] as string[],
   licenseAuthority: "",
   // State license-verification page — the footer links the license number here.
