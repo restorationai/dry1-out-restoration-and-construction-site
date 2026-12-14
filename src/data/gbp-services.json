@@ -1,4 +1,7 @@
 {
+  "basement-flooding-cleanup": [
+    "Flooded Basement Cleanup"
+  ],
   "biohazard-cleanup": [
     "Biohazard & Specialty Cleaning",
     "Biohazard & Trauma Cleanup",
@@ -38,7 +41,8 @@
   ],
   "general-contracting": [
     "General Contracting (Reconstruction & Renovation)",
-    "General Contractor"
+    "General Contractor",
+    "Handyman Remodeling"
   ],
   "mold-inspection": [
     "Mold Inspection & Assessment",
@@ -90,5 +94,8 @@
     "Water Mitigation",
     "Wet Drywall Repair",
     "Wood Floor Water Damage Repair"
+  ],
+  "water-leak-detection": [
+    "Moisture Detection"
   ]
 }
