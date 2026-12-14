@@ -106,14 +106,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "30",
+  gbpReviewCount: "31",
   gbpReviews: [
+    { author: "Oliver", rating: 5, text: "Mike came out to my house as the fire department was still there. He waited until the scene was clear and he educated me the next steps. He got me a hotel and took care of my property. Thank you, Mike.", when: "December 2026" },
     { author: "Sienna", rating: 5, text: "Honest crew who walk you through how adjusters handle mold claims. Would definitely call Dry 1 Out if that ever came up!", when: "November 2026" },
     { author: "Kimberly", rating: 5, text: "A creaking floor near the kitchen ended up being water-damaged subfloor and Dry 1 Out's crew handled it fast and clean, highly recommend!", when: "November 2026" },
     { author: "Ricky", rating: 5, text: "Felt reassured hearing how they'd have handled my relative's flooded basement, quick work and clear communication the whole way. Highly recommend!", when: "November 2026" },
     { author: "Carlos", rating: 5, text: "Great info on smoke smell as a warning sign very helpful!", when: "November 2026" },
     { author: "Fernando", rating: 5, text: "Great owner with absolutely great deals", when: "November 2026" },
-    { author: "Desyre", rating: 5, text: "Quick, friendly conversation with Dry 1 Out Restoration and Construction about how to protect a home from water damage. I'd feel comfortable calling them for restoration in Vista.", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in Vista and Hayward, CA.",
   // optional custom insurance positioning line (Hero renders only when set)
