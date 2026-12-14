@@ -58,7 +58,7 @@ Fire & Water Damage Recovery holds a 4.8-star rating from 112 reviews and operat
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Dry 1 Out Restoration and Construction | 4.9 | 30 | Yes | Yes |
+| Dry 1 Out Restoration and Construction | 4.9 | 31 | Yes | Yes |
 | 1-800 Water Damage of Hayward and Dublin, CA | 5.0 | 65 | Not listed | Not listed |
 | Service Magic Rescue | 5.0 | 19 | Not listed | Not listed |
 | SERVPRO of Downtown San Francisco, Mission District, Potrero Hill | 5.0 | 16 | Not listed | Not listed |
