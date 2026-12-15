@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
   "biohazard-cleanup": [
@@ -27,6 +28,7 @@
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
     "Emergency Water Extraction",
+    "Flood Water Removal",
     "Standing Water Removal"
   ],
   "fire-damage-restoration": [
@@ -36,8 +38,8 @@
     "Fire Damage Cleanup and Repair"
   ],
   "flood-damage-restoration": [
-    "Flood Cleanup",
-    "Flood Restoration"
+    "24/7 Flood Restoration",
+    "Flood Cleanup"
   ],
   "general-contracting": [
     "General Contracting (Reconstruction & Renovation)",
