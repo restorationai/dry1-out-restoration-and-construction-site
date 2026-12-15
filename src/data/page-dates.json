@@ -204,7 +204,11 @@
   "published": "2026-10-20"
  },
  "/locations/scripps-gateway-san-diego-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-15",
+  "published": "2026-12-14"
+ },
+ "/locations/sunnyvale-ca/": {
+  "modified": "2026-12-15",
   "published": "2026-12-14"
  },
  "/privacy/": {
