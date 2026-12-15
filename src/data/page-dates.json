@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/about/": {
@@ -40,11 +40,11 @@
   "published": "2026-11-02"
  },
  "/blog/best-water-damage-restoration-company-in-hayward-ca/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-15",
   "published": "2026-12-10"
  },
  "/blog/best-water-damage-restoration-company-in-vista-ca/": {
-  "modified": "2026-11-24",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/blog/biohazard-cleanup-cost-hayward-ca/": {
@@ -295,6 +295,10 @@
   "modified": "2026-12-14",
   "published": "2026-12-09"
  },
+ "/service-areas/bonita-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/bonita-ca/general-contracting/": {
   "modified": "2026-12-14",
   "published": "2026-12-09"
@@ -379,8 +383,16 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/carlsbad-ca/biohazard-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/carlsbad-ca/crime-scene-cleanup/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/carlsbad-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/carlsbad-ca/fire-damage-restoration/": {
@@ -443,6 +455,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/chula-vista-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/chula-vista-ca/fire-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
@@ -465,6 +481,14 @@
  },
  "/service-areas/concord-ca/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/concord-ca/biohazard-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
+ "/service-areas/concord-ca/crime-scene-cleanup/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/concord-ca/fire-damage-restoration/": {
@@ -571,6 +595,10 @@
   "modified": "2026-12-14",
   "published": "2026-10-04"
  },
+ "/service-areas/del-mar-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/del-mar-ca/general-contracting/": {
   "modified": "2026-12-14",
   "published": "2026-10-04"
@@ -578,6 +606,10 @@
  "/service-areas/del-mar-ca/mold-inspection/": {
   "modified": "2026-12-14",
   "published": "2026-11-25"
+ },
+ "/service-areas/del-mar-ca/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/del-mar-ca/storm-damage-restoration/": {
   "modified": "2026-12-14",
@@ -625,6 +657,10 @@
  },
  "/service-areas/el-cajon-ca/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/el-cajon-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/el-cajon-ca/fire-damage-restoration/": {
@@ -781,6 +817,10 @@
  },
  "/service-areas/fremont-ca/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/fremont-ca/biohazard-cleanup/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/fremont-ca/crime-scene-cleanup/": {
@@ -967,6 +1007,10 @@
   "modified": "2026-12-14",
   "published": "2026-12-09"
  },
+ "/service-areas/imperial-beach-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/imperial-beach-ca/general-contracting/": {
   "modified": "2026-12-14",
   "published": "2026-12-09"
@@ -1095,6 +1139,10 @@
   "modified": "2026-12-14",
   "published": "2026-12-09"
  },
+ "/service-areas/lakeside-ca/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/lakeside-ca/storm-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-12-09"
@@ -1203,6 +1251,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/oakland-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/oakland-ca/fire-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
@@ -1253,6 +1305,10 @@
  },
  "/service-areas/oceanside-ca/biohazard-cleanup/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/oceanside-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/oceanside-ca/fire-damage-restoration/": {
@@ -1435,6 +1491,10 @@
   "modified": "2026-12-14",
   "published": "2026-10-02"
  },
+ "/service-areas/rancho-santa-fe-ca/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/rancho-santa-fe-ca/post-construction-cleaning/": {
   "modified": "2026-12-14",
   "published": "2026-10-02"
@@ -1567,6 +1627,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/san-francisco-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/san-francisco-ca/fire-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
@@ -1615,12 +1679,20 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/san-jose-ca/biohazard-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/san-jose-ca/crime-scene-cleanup/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
  "/service-areas/san-jose-ca/emergency-board-up/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/san-jose-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/san-jose-ca/fire-damage-restoration/": {
@@ -1811,9 +1883,17 @@
   "modified": "2026-12-14",
   "published": "2026-12-08"
  },
+ "/service-areas/santee-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/santee-ca/general-contracting/": {
   "modified": "2026-12-14",
   "published": "2026-12-09"
+ },
+ "/service-areas/santee-ca/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/santee-ca/storm-damage-restoration/": {
   "modified": "2026-12-14",
@@ -1879,6 +1959,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/sunnyvale-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/sunnyvale-ca/fire-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
@@ -1895,6 +1979,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-29"
  },
+ "/service-areas/sunnyvale-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-29"
+ },
  "/service-areas/sunnyvale-ca/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-29"
@@ -1909,6 +1997,10 @@
  },
  "/service-areas/temecula-ca/crime-scene-cleanup/": {
   "modified": "2026-12-14",
+  "published": "2026-09-29"
+ },
+ "/service-areas/temecula-ca/emergency-water-removal/": {
+  "modified": "2026-12-15",
   "published": "2026-09-29"
  },
  "/service-areas/temecula-ca/fire-damage-restoration/": {
