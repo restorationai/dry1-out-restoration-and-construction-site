@@ -2,7 +2,7 @@
 archetype: "blog-post"
 title: "Crime Scene Cleanup Cost in Hayward, CA (And Who Actually Pays for It)"
 h1: "Crime Scene Cleanup Cost in Hayward, CA (And Who Actually Pays for It)"
-meta_description: "Crime scene cleanup in Hayward typically runs $1,500 to $10,000+. Here's what drives the price, how CalVCB reimbursement works, and what insurance usually covers."
+meta_description: "Crime scene cleanup in Hayward typically runs $1,500 to $8,000, with large or heavily contaminated scenes costing more."
 primary_keyword: "crime scene cleanup cost in hayward"
 secondary_keywords: ["typical price ranges for crime scene cleanup", "does California Victim Compensation (CalVCB) cover crime scene cleanup", "homeowners and landlord insurance coverage", "what affects the price (scene size, materials removed)", "what happens after police release the scene"]
 search_intent: "commercial"
