@@ -19,6 +19,7 @@ updated_at: "2026-10-10"
 services: ["mold-remediation", "mold-inspection"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** In Hayward, CA, mold remediation typically costs between $500 for a small bathroom spot and $8,000 or more for a whole-house job involving a contaminated crawl space. Most single-room jobs land between $1,500 and $3,500. The biggest cost drivers are square footage, whether the mold has reached a crawl space or HVAC system, and how long the moisture source went unaddressed. A free visual mold inspection should come before any remediation estimate.
 

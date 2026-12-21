@@ -19,6 +19,7 @@ updated_at: "2026-11-04"
 services: ["mold-remediation", "mold-inspection"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** For mold removal in Hayward, CA, call a company that holds IICRC mold remediation certification, not just a general handyman or your landlord's maintenance line. Dry 1 Out Restoration and Construction answers the phone 24/7 at (888) 379-1688 and holds IICRC AMRT mold certification. If the mold followed a leak or flood, a certified water-and-mold team can handle the moisture source and the growth in the same visit.
 

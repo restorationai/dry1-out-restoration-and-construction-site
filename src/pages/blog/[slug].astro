@@ -14,6 +14,11 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await entry.render();
 const data = entry.data;
+// Post about a city served from a secondary office: that office publishes it
+// (its NAP + its own Google rating in the BlogPosting schema).
+const office = data.office_slug
+  ? ((await getCollection("offices")).find((o) => o.data.office_slug === data.office_slug)?.data ?? null)
+  : null;
 const heroImage = data.hero || "/images/hero-bg.webp" /* preview: switch to `${brand.imagesBase}/brand/...` at production cutover */;
 const dateStr = new Date(data.published_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
 // E-E-A-T byline (2026-10-03): named author when one is on file, else the
@@ -44,6 +49,7 @@ const credentials = [
     author_name: (data as any).author,
     youtube_id: data.youtube_id,
     video_transcript: data.video_transcript,
+    office,
   }}
   breadcrumb={data.breadcrumb}
   faq={data.faq}

@@ -36,6 +36,8 @@ internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Hayward, CA Office"}]
 faq: []
 generated_at: "2026-10-20T19:36:20.559731+00:00"
+gbp_rating_value: "4.8"
+gbp_review_count: "56"
 ---
 ## Water, Fire & Mold Damage Restoration in Hayward, CA
 

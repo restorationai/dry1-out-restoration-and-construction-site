@@ -19,6 +19,7 @@ updated_at: "2026-11-22"
 services: ["sewage-cleanup", "biohazard-cleanup", "water-damage-restoration"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** For a sewage backup in Hayward, stop using every water fixture in the house first, then call a restoration company for cleanup and a plumber to clear the line. Sewage is always Category 3 (black water) under the IICRC S500 standard, so it needs PPE, antimicrobial treatment, and often removal of carpet, padding, and drywall, not a mop and a bucket. Call the City of Hayward's sewer line only if the backup looks like a public main problem affecting more than one property.
 

@@ -19,6 +19,7 @@ updated_at: "2026-11-06"
 services: ["water-damage-restoration"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** For water damage in Hayward, CA, call a licensed water damage restoration company first if the source is stopped or stoppable. Call a plumber first only if water is still actively flowing and no one can shut it off. Call 911 or PG&E first if there's a fire, gas smell, or standing water near an electrical panel. Dry 1 Out Restoration and Construction answers 24/7 at (888) 379-1688 and handles extraction, drying, and the insurance paperwork from there.
 

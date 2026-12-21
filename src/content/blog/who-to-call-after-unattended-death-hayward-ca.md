@@ -19,6 +19,7 @@ updated_at: "2026-12-04"
 services: ["trauma-scene-cleanup", "biohazard-cleanup", "odor-removal"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** After an unattended death, call 911 first, then let the Alameda County Sheriff's Office Coroner's Bureau and the family take their steps. Once the scene is officially released, call a certified trauma scene cleanup company, not a general cleaning service or a landlord's maintenance crew, because the cleanup involves bloodborne pathogens and specialized disposal that ordinary cleaners aren't equipped or licensed to handle.
 

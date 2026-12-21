@@ -19,6 +19,7 @@ updated_at: "2026-11-29"
 services: ["biohazard-cleanup", "crime-scene-cleanup", "trauma-scene-cleanup", "odor-removal", "reconstruction"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** In Hayward, biohazard and trauma scene cleanup typically costs $500 to $20,000 or more, depending on how much contamination is present, how long it sat before discovery, and how many porous materials like carpet, subfloor, or drywall have to come out. Most residential jobs land between $1,500 and $8,000. Homeowners insurance sometimes covers part of the cost, but the answer depends on the cause of the incident and your specific policy.
 
