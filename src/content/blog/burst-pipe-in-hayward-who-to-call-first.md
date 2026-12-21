@@ -19,6 +19,7 @@ updated_at: "2026-11-24"
 services: []
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 If a pipe just let go somewhere in your Hayward house and water is spreading across the floor, stop and do three things before you read another word: find the main shutoff, turn it, and get people and pets away from any water near outlets or the breaker panel. The rest of this page tells you exactly who to call next and why the order matters.
 

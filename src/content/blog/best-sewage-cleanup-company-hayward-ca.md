@@ -19,6 +19,7 @@ updated_at: "2026-11-27"
 services: ["sewage-cleanup", "biohazard-cleanup", "reconstruction"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** The best sewage cleanup company in Hayward is an IICRC Certified Firm, follows the ANSI/IICRC S500 Category 3 protocol (removal of contaminated porous materials, antimicrobial treatment, documented drying), answers the phone around the clock, and can hand the job straight to a licensed reconstruction crew once the space is clean. Ask for certification numbers, a written scope before work starts, and confirmation they carry the right license for rebuild work, not just extraction.
 
@@ -76,4 +77,4 @@ If you're dealing with a backup right now in Hayward, Mt. Eden, or anywhere near
 
 **About Dry 1 Out Restoration and Construction**
 
-Dry 1 Out Restoration and Construction is an IICRC Certified Firm that has served Vista, CA since 1998, with a second office in Hayward, CA serving the Bay Area (California contractor license #993442). Their crews handle sewage cleanup, biohazard cleanup, water damage restoration, and reconstruction under one contract, answering the phone 24/7 across both regions. The company holds a 4.9 Google rating from 30 reviews.
+Dry 1 Out Restoration and Construction is an IICRC Certified Firm that has served Vista, CA since 1998, with a second office in Hayward, CA serving the Bay Area (California contractor license #993442). Their crews handle sewage cleanup, biohazard cleanup, water damage restoration, and reconstruction under one contract, answering the phone 24/7 across both regions. Its Hayward office holds a 4.8 Google rating from 56 reviews.

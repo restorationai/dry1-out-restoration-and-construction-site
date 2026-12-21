@@ -19,6 +19,7 @@ updated_at: "2026-11-13"
 services: ["emergency-board-up", "fire-damage-restoration"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 If a fire just went through your kitchen, someone kicked in your back door overnight, or last night's wind drove a branch through your living room window, the open hole in your home's envelope is the first problem to solve. For emergency board-up in Hayward, CA, call [Dry 1 Out Restoration and Construction at (888) 379-1688](tel:+18883791688). Dry 1 Out answers the phone 24/7 and is an [IICRC](https://www.iicrc.org/) Certified Firm, so the same call that gets your windows, doors, or roof secured also starts the documentation trail your insurance adjuster will ask for.
 

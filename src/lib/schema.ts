@@ -35,6 +35,7 @@ export type PageSchemaContext = {
   office?: {
     office_slug: string; street: string; city: string; state: string;
     zip?: string; lat?: number | null; lng?: number | null;
+    gbp_rating_value?: string | null; gbp_review_count?: string | null;
   } | null;
 };
 
@@ -247,6 +248,63 @@ function service(ctx: PageSchemaContext) {
   };
 }
 
+function blogPublisher(ctx: PageSchemaContext, bizName: string) {
+  // A post about a city served from a secondary office (frontmatter
+  // office_slug, AI search 12-21 Hayward): the publisher is that office's
+  // LocalBusiness node (same @id and address as its /locations/ page) with
+  // that office's OWN Google rating; no rating when the office has none
+  // synced, never the main office's.
+  const o = ctx.office;
+  if (o) {
+    const officeUrl = `${brand.canonicalUrl}/locations/${o.office_slug}/`;
+    return {
+      "@type": "LocalBusiness",
+      "@id": `${officeUrl}#localbusiness`,
+      name: bizName,
+      url: officeUrl,
+      telephone: brand.phoneRaw,
+      logo: { "@type": "ImageObject", url: brand.logoUrl },
+      image: brand.logoUrl,
+      ...(safe(o.gbp_rating_value) && safe(o.gbp_review_count)
+        ? { aggregateRating: { "@type": "AggregateRating", ratingValue: o.gbp_rating_value,
+            reviewCount: o.gbp_review_count, bestRating: "5", worstRating: "1" } }
+        : {}),
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: o.street,
+        addressLocality: o.city,
+        addressRegion: o.state,
+        postalCode: safe(o.zip),
+        addressCountry: "US",
+      },
+      parentOrganization: { "@type": "Organization", "@id": `${brand.canonicalUrl}/#organization` },
+    };
+  }
+  return {
+    "@type": "LocalBusiness",
+    "@id": entityId,
+    name: bizName,
+    url: brand.canonicalUrl,
+    telephone: brand.phoneRaw,
+    logo: { "@type": "ImageObject", url: brand.logoUrl },
+    image: brand.logoUrl,
+    // rankai:blog-rating (Santino 2026-11-17): the client's live Google rating on the
+    // post's LocalBusiness, the same values and gate as the site-wide node.
+    ...(safe(brand.gbpRatingValue) && safe(brand.gbpReviewCount)
+      ? { aggregateRating: { "@type": "AggregateRating", ratingValue: brand.gbpRatingValue,
+          reviewCount: brand.gbpReviewCount, bestRating: "5", worstRating: "1" } }
+      : {}),
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: brand.streetAddress,
+      addressLocality: brand.addressCity,
+      addressRegion: brand.addressState,
+      postalCode: brand.postalCode,
+      addressCountry: "US",
+    },
+  };
+}
+
 function blogPosting(ctx: PageSchemaContext) {
   // E-E-A-T (2026-10-03): the author is a real person on file (frontmatter
   // `author`, from companies.account_owner_name) when we have one, else the
@@ -270,29 +328,7 @@ function blogPosting(ctx: PageSchemaContext) {
     datePublished: ctx.post_published_at,
     dateModified: ctx.post_updated_at ?? ctx.post_published_at,
     author,
-    publisher: {
-      "@type": "LocalBusiness",
-      "@id": entityId,
-      name: bizName,
-      url: brand.canonicalUrl,
-      telephone: brand.phoneRaw,
-      logo: { "@type": "ImageObject", url: brand.logoUrl },
-      image: brand.logoUrl,
-      // rankai:blog-rating (Santino 2026-11-17): the client's live Google rating on the
-      // post's LocalBusiness, the same values and gate as the site-wide node.
-      ...(safe(brand.gbpRatingValue) && safe(brand.gbpReviewCount)
-        ? { aggregateRating: { "@type": "AggregateRating", ratingValue: brand.gbpRatingValue,
-            reviewCount: brand.gbpReviewCount, bestRating: "5", worstRating: "1" } }
-        : {}),
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: brand.streetAddress,
-        addressLocality: brand.addressCity,
-        addressRegion: brand.addressState,
-        postalCode: brand.postalCode,
-        addressCountry: "US",
-      },
-    },
+    publisher: blogPublisher(ctx, bizName),
     mainEntityOfPage: { "@type": "WebPage", "@id": `${brand.canonicalUrl}${ctx.url}` },
     articleSection: ctx.primary_service_display,
   };

@@ -94,6 +94,10 @@ const blog = defineCollection({
     faq: z.array(faqItem).default([]),
     youtube_id: z.string().optional(),
     video_transcript: z.string().optional().default(""),
+    // a post about a city served from a secondary office (offices/<slug>.md):
+    // the BlogPosting publisher is that office, its address and its own
+    // Google rating (AI search 12-21, Hayward posts showed Vista's NAP + rating)
+    office_slug: z.string().optional(),
   }),
 });
 
@@ -152,6 +156,9 @@ const offices = defineCollection({
     main_state: z.string().nullable().optional(),
     // the office's local region ("Tampa Bay"), plan-input brand.office_regions (11-21)
     region: z.string().nullable().optional(),
+    // this office's own Google profile rating, synced by sync_brand_reviews.py
+    gbp_rating_value: z.string().nullable().optional(),
+    gbp_review_count: z.string().nullable().optional(),
     services: z.array(z.string()).default([]),
     nearby_areas: z
       .array(z.object({ slug: z.string(), city: z.string(), state: z.string(), miles: z.number() }))

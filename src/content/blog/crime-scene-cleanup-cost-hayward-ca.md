@@ -19,6 +19,7 @@ updated_at: "2026-12-17"
 services: ["crime-scene-cleanup", "biohazard-cleanup", "blood-cleanup"]
 rendered: true
 author: "Jason Pacheco"
+office_slug: "hayward-ca"
 ---
 **TL;DR:** Crime scene cleanup in Hayward typically costs $1,500 to $8,000, with large or heavily contaminated scenes running higher once materials removal and disposal are added. California's Victim Compensation Board (CalVCB) can reimburse eligible victims or family members for crime scene cleanup tied to a qualifying violent crime, homeowners or landlord insurance may cover part of the rest depending on the policy, and a licensed biohazard cleanup company documents the work so both claims go through cleanly.
 
