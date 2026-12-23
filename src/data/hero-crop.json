@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "29b240ce39a547f15a9ee9c87b019aa2055ac2f7c31f2e380a1e25adf3b879b8",
+  "subject": "DryOut branded company vans",
+  "box": [
+    0.2966,
+    0.34,
+    0.9336,
+    0.8
+  ],
+  "fits": true,
+  "whole": false,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}
