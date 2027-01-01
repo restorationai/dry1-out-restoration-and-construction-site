@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
@@ -22,8 +23,10 @@
   ],
   "emergency-board-up": [
     "Emergency Board Ups",
+    "Emergency Roof Tarp",
     "Emergency Roof Tarping",
-    "Emergency Tarping"
+    "Emergency Tarping",
+    "Window Board Up"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
@@ -57,14 +60,17 @@
     "Black Mold Removal",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Microbial Remediation (Mold Removal)",
     "Mold Cleaning",
     "Mold Damage Restoration",
     "Mold Removal Behind Walls"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Fire and Smoke Odor Removal",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke Odor Removal"
   ],
   "sewage-cleanup": [
@@ -85,6 +91,7 @@
     "Wind Damage Repair"
   ],
   "water-damage-restoration": [
+    "Dehumidification",
     "Drywall Water Damage Repair",
     "Hardwood Floor Water Damage",
     "Laminate Floor Water Damage",
